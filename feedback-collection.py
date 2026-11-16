@@ -1,3 +1,4 @@
+
 feedbacks = []
 
 while True:
@@ -5,7 +6,8 @@ while True:
     print("1. Give Feedback")
     print("2. View Feedback")
     print("3. Delete Feedback")
-    print("4. Exit")
+    print("4. Highest Rating")
+    print("5. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -26,7 +28,6 @@ while True:
 
             print("Feedback submitted successfully!")
 
-    
     elif choice == "2":
         if not feedbacks:
             print("No feedback available!")
@@ -38,7 +39,6 @@ while True:
                 print("Name:", item["name"])
                 print("Feedback:", item["feedback"])
                 print("Rating:", item["rating"], "/ 5")
-
 
     elif choice == "3":
         if not feedbacks:
@@ -58,8 +58,18 @@ while True:
             if not found:
                 print("Feedback not found!")
 
-
     elif choice == "4":
+        if not feedbacks:
+            print("No feedback available!")
+        else:
+            highest = max(feedbacks, key=lambda x: x["rating"])
+
+            print("\n===== HIGHEST RATING =====")
+            print("Name:", highest["name"])
+            print("Feedback:", highest["feedback"])
+            print("Rating:", highest["rating"], "/ 5")
+
+    elif choice == "5":
         print("Thank you for using Feedback Collection System!")
         break
 
