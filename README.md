@@ -1,31 +1,44 @@
-# Feedback Collection System 📝
+# Feedback Collection System
 
 ## About the Project
-The Feedback Collection System is a beginner-friendly Python project that allows users to submit, view, and delete feedback along with ratings. It also identifies the highest-rated feedback.
+The Feedback Collection System is a simple Python-based project that allows users to submit, view, and manage feedback along with ratings.
+
+This project helps beginners understand Python concepts such as lists, dictionaries, loops, conditional statements, and built-in functions.
 
 ## Features
-- **Give Feedback:** Enter name, feedback and rating.
-- **View Feedback:** Display all submitted feedback.
-- **Delete Feedback:** Delete feedback using the person's name.
-- **Highest Rating:** Find and display the feedback with the highest rating.
-- **Exit:** Close the program.
+
+1. **Give Feedback** – Enter your name, feedback, and rating (1–5).
+2. **View Feedback** – Display all submitted feedback.
+3. **Delete Feedback** – Delete feedback using the user's name.
+4. **Highest Rating** – Find and display the feedback with the highest rating.
+5. **Lowest Rating** – Find and display the feedback with the lowest rating.
+6. **Exit** – Exit the program.
 
 ## Technologies Used
-- Python
+- Python 3
+- VS Code
+
+## Python Concepts Used
 - Lists
 - Dictionaries
 - While Loop
-- Conditional Statements
+- If-Else Statements
 - For Loop
-- Built-in Functions (`max()` and `enumerate()`)
+- `append()` and `remove()`
+- `max()` and `min()`
+- `enumerate()`
+- `lambda` function
+- String methods (`lower()`)
 
 ## How to Run
+
 1. Download or clone this repository.
-2. Open the project folder.
-3. Run the Python file.
+2. Open the project folder in VS Code.
+3. Open the Python file.
+4. Run the following command:
 
 ```bash
-python feedback.py
+python feedback-collection.py
 ```
 
 ## Sample Output
@@ -36,23 +49,20 @@ python feedback.py
 2. View Feedback
 3. Delete Feedback
 4. Highest Rating
-5. Exit
+5. Lowest Rating
+6. Exit
 
-Enter your choice: 1
-
-Enter your name: Riddhi
-Enter your feedback: Excellent service!
-Give rating (1-5): 5
-
-Feedback submitted successfully!
+Enter your choice:
 ```
 
-## Learning Outcomes
-- Understanding lists and dictionaries.
-- Working with user input.
-- Using loops and conditional statements.
-- Finding maximum values using `max()`.
-- Managing records in Python.
+## Future Improvements
+- Search feedback by name.
+- Calculate average ratings.
+- Display total feedback submissions.
+- Save feedback permanently using file handling.
+- Add an update feedback option.
 
 ## Author
-Riddhi Deshmukh
+**Riddhi Deshmukh**
+
+Created as a beginner Python project to practise programming and improve problem-solving skills.
