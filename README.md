@@ -64,5 +64,3 @@ Enter your choice:
 
 ## Author
 **Riddhi Deshmukh**
-
-Created as a beginner Python project to practise programming and improve problem-solving skills.
