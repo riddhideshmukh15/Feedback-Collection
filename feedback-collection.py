@@ -7,7 +7,8 @@ while True:
     print("2. View Feedback")
     print("3. Delete Feedback")
     print("4. Highest Rating")
-    print("5. Exit")
+    print("5. Lowest Rating")
+    print("6. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -70,6 +71,17 @@ while True:
             print("Rating:", highest["rating"], "/ 5")
 
     elif choice == "5":
+        if not feedbacks:
+            print("No feedback available!")
+        else:
+            lowest = min(feedbacks, key=lambda x: x["rating"])
+
+            print("\n===== LOWEST RATING =====")
+            print("Name:", lowest["name"])
+            print("Feedback:", lowest["feedback"])
+            print("Rating:", lowest["rating"], "/ 5")
+
+    elif choice == "6":
         print("Thank you for using Feedback Collection System!")
         break
 
